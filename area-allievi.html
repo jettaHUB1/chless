@@ -1,0 +1,6 @@
+<!DOCTYPE html><html lang="it"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Area allievi</title><link rel="stylesheet" href="style.css"></head>
+<body><header class="hero"><nav class="topnav"><strong>♟️ Scacchi Junior</strong><div><a href="index.html">Home</a><a href="lezioni.html">Lezioni</a><a href="certificato.html">Certificato</a></div></nav><div class="hero-content"><h1>Area allievi</h1><p>Progressi salvati nel browser.</p></div></header>
+<main class="container">
+<section class="card"><h2>Profilo</h2><label>Nome allievo</label><input id="studentName" oninput="saveStudentName()" placeholder="Nome bambino"><p id="progress"></p></section>
+<section class="card"><h2>Dati</h2><button onclick="exportData()">Esporta dati</button> <button onclick="importData()">Importa dati</button><textarea id="dataBox" placeholder="Qui comparirà il JSON di export/import"></textarea></section>
+</main><footer>Scacchi Junior</footer><script src="app.js"></script><script>initStudentArea();</script></body></html>

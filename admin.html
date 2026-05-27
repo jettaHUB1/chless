@@ -1,0 +1,5 @@
+<!DOCTYPE html><html lang="it"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Admin</title><link rel="stylesheet" href="style.css"></head>
+<body><header class="hero"><nav class="topnav"><strong>♟️ Scacchi Junior</strong><div><a href="index.html">Home</a><a href="lezioni.html">Lezioni</a></div></nav><div class="hero-content"><h1>Pannello istruttore</h1><p>Versione locale dimostrativa.</p></div></header>
+<main class="container"><section class="card"><h2>Note istruttore</h2><p class="muted">Scrivi appunti sulle lezioni. Restano salvati nel browser.</p><textarea id="adminNotes" oninput="localStorage.setItem('adminNotes',this.value)"></textarea></section>
+<section class="card"><h2>Funzioni online future</h2><ul><li>Login reale: Firebase/Auth0/Supabase</li><li>Database allievi: Supabase/Firebase</li><li>Motore scacchistico: Stockfish WebAssembly</li><li>Compatibilità PGN/FEN: librerie chess.js</li></ul></section></main>
+<footer>Scacchi Junior</footer><script>document.getElementById('adminNotes').value=localStorage.getItem('adminNotes')||'';</script></body></html>

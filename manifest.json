@@ -1,0 +1,9 @@
+{
+  "name": "Scacchi Junior",
+  "short_name": "ScacchiJunior",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#fff7ed",
+  "theme_color": "#0f172a",
+  "icons": []
+}

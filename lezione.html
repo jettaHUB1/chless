@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lezione</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="hero"><nav class="topnav"><strong>♟️ Scacchi Junior</strong><div><a href="lezioni.html">Lezioni</a><a href="area-allievi.html">Area allievi</a></div></nav><div class="hero-content"><h1 id="lessonTitle">Lezione</h1><p id="lessonDesc"></p></div></header>
+<main class="container">
+  <section class="card">
+    <h2>Scacchiera con mosse legali</h2>
+    <p class="muted">Scegli un pezzo per inserirlo, oppure trascina un pezzo già presente. Le mosse illegali vengono bloccate.</p>
+    <div class="picker" id="picker"></div>
+    <p class="note" id="note">Pezzo selezionato: ♔</p>
+    <div class="board-wrap"><div id="board" class="board"></div></div>
+    <p><button onclick="resetBoard()">Posizione iniziale</button> <button onclick="clearBoard()">Pulisci</button> <button onclick="saveBoard()">Salva posizione</button> <button onclick="completeLesson()">Completa lezione</button></p>
+  </section>
+  <section class="card">
+    <h2>Approfondimento</h2>
+    <p id="deepText"></p>
+    <h3>Esercizio</h3>
+    <p id="exercise"></p>
+  </section>
+</main>
+<footer>Scacchi Junior</footer>
+<script src="app.js"></script>
+<script>initLessonPage();</script>
+</body></html>
